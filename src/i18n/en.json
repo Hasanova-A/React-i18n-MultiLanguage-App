@@ -1,0 +1,50 @@
+{
+    "home": {
+        "h1headphones": "Smart Headphones",
+      "pheadphones": "Headphones are a type of audio equipment that are worn on or over the ears to listen to music, podcasts, audiobooks, and other forms of audio content privately.",
+      "by-product": "Buy Product",
+      "check-all": "Check All Products",
+      "p-next": "Previos / Next"
+    },
+    "header": {
+        "lang": "LANGUAGES",
+        "eng": "ENGLISH",
+        "arabic": "ARABIC",
+        "chinese": "CHIENESE",
+        "country": "COUNTRY",
+        "q-help": "QUICK HELP",
+        "shipping": "FREE SHIPPING FOR ALL ORDERS OF $340",
+        "categories": "CATEGORIES",
+        "home": "HOME PAGES",
+        "shop": "SHOP",
+        "pages": "PAGES",
+        "features": "FEATURES",
+        "mega-menu": "MEGA MENU",
+        "flash-deals": "FLASH DEALS",
+        "new-arr": "NEW ARRIVALS",
+        "s-sale": "SUPER SALE!",
+        "outlet": "OUTLET"
+    },
+    "footer": {
+        "s-media": "Social Media",
+        "d-apps": "Download apps",
+        "subscribe": "Subscribe to the newsletter",
+        "submit": "Submit",
+        "need-help": "Need help? Call now!",
+        "a-electron": "About Electron",
+        "e-inside": "Electron Inside",
+        "a-us": "About Us",
+        "company": "Company",
+        "careers": "Careers",
+        "brands": "Brands",
+        "q-links": "Quick Links",
+        "policies": "Policies",
+        "s-phones": "Smart Phones",
+        "o-tracking": "Order Tracking",
+        "t-conditions": "Terms & Conditions",
+        "p-policy": "Privacy Policy",
+        "tutorials": "Tutorials",
+        "bestseller": "Bestseller",
+        "accessories": "Accessories"
+    }
+}

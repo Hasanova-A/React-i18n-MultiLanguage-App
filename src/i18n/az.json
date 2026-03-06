@@ -1,0 +1,50 @@
+{
+    "home": {
+        "h1headphones": "Smart qulaqciq",
+        "pheadphones": "Qulaqlıqlar musiqiyə, podkastlara, audiokitablara və audio məzmunun digər formalarına qulaq asmaq üçün qulaqlara və ya qulaqlara taxılan audio avadanlıq növüdür.",
+        "by-product": "Məhsul al",
+        "check-all": "Məhsulları yoxlayın",
+        "p-next": "Əvvəlki / Sonrakı"
+    },
+    "header": {
+        "lang": "DİLLƏR",
+        "eng": "İNGILİS",
+        "arabic": "ƏRƏB",
+        "chinese": "ÇİN",
+        "country": "ÖLKƏ",
+        "q-help": "TEZ KÖMƏK",
+        "shipping": "340$ bütün SİFARİŞLƏR ÜÇÜN ÇATDIRILMA PULSUZDUR",
+        "categories": "KATEQORIYA",
+        "home": "ANA SƏHİFƏ",
+        "shop": "ALIŞVERİŞ",
+        "pages": "SƏHİFƏLƏR",
+        "features": "XÜSUSİYYƏTLƏRİ",
+        "mega-menu": "MEGA MENU",
+        "flash-deals": "FLAŞ QAZILAR",
+        "new-arr": "YENİ GƏLƏNLƏR",
+        "s-sale": "SUPER ENDİRİM!",
+        "outlet": "ÇIXIŞ"
+    },
+     "footer": {
+        "s-media": "Sosial Media",
+        "d-apps": "Proqramları yükləyin",
+        "subscribe": "Bülletenə abunə olun",
+        "submit": "Təqdim et",
+        "need-help": "Kömək lazımdır? İndi zəng edin!",
+        "a-electron": "Elektron haqqında",
+        "e-inside": "Elektron İçində",
+        "a-us": "Haqqımızda",
+        "company": "Şirkət",
+        "careers": "Karyera",
+        "brands": "Brendlər",
+        "q-links": "Sürətli bağlantılar",
+        "policies": "Siyasətlər",
+        "s-phones": "Smartfon",
+        "o-tracking": "Sifariş İzləmə",
+        "t-conditions": "Qaydalar & Şərtlər",
+        "p-policy": "Məxfilik Siyasəti",
+        "tutorials": "Dərsliklər",
+        "bestseller": "Bestseller",
+        "accessories": "Aksesuarlar"
+    }
+}
